@@ -38671,6 +38671,24 @@
     "actionid": 1730,
     "actioncode": "",
     "tenantId": "pg"
+  },
+  {
+    "rolecode": "MOE_CREATOR",
+    "actionid": 4739,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "MOE_CREATOR",
+    "actionid": 4740,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "MOE_CREATOR",
+    "actionid": 4741,
+    "actioncode": "",
+    "tenantId": "pg"
   }
   ]
 }

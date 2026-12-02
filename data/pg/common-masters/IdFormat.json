@@ -853,6 +853,10 @@
         {
             "format": "WMS-CMP-[SEQ_EG_WMS_AP_COMPONENT]",
             "idname": "wms.actionplan.componentnumber"
+        },
+        {
+            "format": "WMS-MOE-[cy:yyyy-MM-dd]-[SEQ_EG_WMS_MOE_APPLICATION]",
+            "idname": "wms.modeexecution.applicationnumber"
         }
     ]
 }
