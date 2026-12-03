@@ -30568,6 +30568,42 @@
   "serviceCode": "report",
   "code": "null",
   "path": ""
+},
+{
+  "id": 4739,
+  "name": "Create Mode of Execution",
+  "url": "/works-management-service/mode-of-execution/v1/_create",
+  "displayName": "Create Mode of Execution",
+  "orderNumber": 0,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "works-management-service",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4740,
+  "name": "Update Mode of Execution",
+  "url": "/works-management-service/mode-of-execution/v1/_update",
+  "displayName": "Update Mode of Execution",
+  "orderNumber": 0,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "works-management-service",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4741,
+  "name": "Search Mode of Execution",
+  "url": "/works-management-service/mode-of-execution/v1/_search",
+  "displayName": "Search Mode of Execution",
+  "orderNumber": 0,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "works-management-service",
+  "code": "null",
+  "path": ""
 }
   ]
 }
