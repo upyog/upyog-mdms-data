@@ -109,6 +109,30 @@
       ],
       "maxSizeMB": 5,
       "active": true
+    },
+    {
+      "code": "BID_JUSTIFICATION_SUPPORTING_DOCUMENT",
+      "name": "Bid Justification Supporting Document",
+      "owner": "COMPONENT",
+      "required": false,
+      "supporting": false,
+      "allowedFormats": [
+        "pdf"
+      ],
+      "maxSizeMB": 5,
+      "active": true
+    },
+    {
+      "code": "INSTRUMENT_SUPPORTING_DOCUMENT",
+      "name": "Instrument Supporting Document",
+      "owner": "COMPONENT",
+      "required": false,
+      "supporting": false,
+      "allowedFormats": [
+        "pdf"
+      ],
+      "maxSizeMB": 5,
+      "active": true
     }
   ]
 }
