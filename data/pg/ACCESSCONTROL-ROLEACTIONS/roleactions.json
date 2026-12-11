@@ -38673,55 +38673,19 @@
     "tenantId": "pg"
   },
   {
-    "rolecode": "WMS_CREATOR",
+    "rolecode": "MOE_CREATOR",
     "actionid": 4739,
     "actioncode": "",
     "tenantId": "pg"
   },
   {
-    "rolecode": "WMS_VERIFIER",
-    "actionid": 4739,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "WMS_APPROVER",
-    "actionid": 4739,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "WMS_CREATOR",
+    "rolecode": "MOE_CREATOR",
     "actionid": 4740,
     "actioncode": "",
     "tenantId": "pg"
   },
   {
-    "rolecode": "WMS_VERIFIER",
-    "actionid": 4740,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "WMS_APPROVER",
-    "actionid": 4740,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "WMS_CREATOR",
-    "actionid": 4741,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "WMS_VERIFIER",
-    "actionid": 4741,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "WMS_APPROVER",
+    "rolecode": "MOE_CREATOR",
     "actionid": 4741,
     "actioncode": "",
     "tenantId": "pg"

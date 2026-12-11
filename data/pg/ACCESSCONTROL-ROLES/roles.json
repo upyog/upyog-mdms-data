@@ -1133,6 +1133,11 @@
       "description": "ULB maker: creates, edits, submits and withdraws Action Plans"
     },
     {
+      "code": "MOE_CREATOR",
+      "name": "Mode of Execution Creator",
+      "description": "Creates and manages Mode of Execution records"
+    },
+    {
       "code": "WMS_VERIFIER",
       "name": "WMS Verifier",
       "description": "Checks entered data against the approval evidence"
