@@ -38479,6 +38479,216 @@
     "actionid": 4723,
     "actioncode": "",
     "tenantId": "pg"
-  }    
+  },
+  {
+    "rolecode": "WMS_CREATOR",
+    "actionid": 4724,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_CREATOR",
+    "actionid": 4725,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_CREATOR",
+    "actionid": 4726,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_CREATOR",
+    "actionid": 4727,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_CREATOR",
+    "actionid": 4728,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VERIFIER",
+    "actionid": 4725,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VERIFIER",
+    "actionid": 4726,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VERIFIER",
+    "actionid": 4727,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_APPROVER",
+    "actionid": 4725,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_APPROVER",
+    "actionid": 4726,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_APPROVER",
+    "actionid": 4727,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4726,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4727,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "SUPERUSER",
+    "actionid": 4728,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "SUPERUSER",
+    "actionid": 4729,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4730,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4731,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4732,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4733,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4734,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4735,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4736,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4737,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 4738,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_CREATOR",
+    "actionid": 2155,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VERIFIER",
+    "actionid": 2155,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_APPROVER",
+    "actionid": 2155,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 2155,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_CREATOR",
+    "actionid": 1730,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VERIFIER",
+    "actionid": 1730,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_APPROVER",
+    "actionid": 1730,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "WMS_VIEWER",
+    "actionid": 1730,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "MOE_CREATOR",
+    "actionid": 4739,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "MOE_CREATOR",
+    "actionid": 4740,
+    "actioncode": "",
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "MOE_CREATOR",
+    "actionid": 4741,
+    "actioncode": "",
+    "tenantId": "pg"
+  }
   ]
 }
