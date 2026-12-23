@@ -1151,6 +1151,11 @@
       "code": "WMS_VIEWER",
       "name": "WMS Viewer",
       "description": "Search, view and export within jurisdiction"
+    },
+    {
+      "code": "ND_INGEST_MONITOR",
+      "name": "ND_INGEST_MONITOR",
+      "description": "Allows users to view ingestion summaries, ingestion call details, daily coverage and ULB-wise ingestion data"
     }
   ]
 }

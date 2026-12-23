@@ -30604,6 +30604,50 @@
   "serviceCode": "works-management-service",
   "code": "null",
   "path": ""
-}
+},
+{
+  "id": 4742,
+  "name": "National Dashboard: Ingestion Summary",
+  "url": "/national-dashboard/monitoring/summary",
+  "displayName": "Ingestion Summary",
+  "orderNumber": 0,
+  "enabled": false,
+  "serviceCode": "NSS",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4743,
+  "name": "National Dashboard: Ingestion Calls",
+  "url": "/national-dashboard/monitoring/calls",
+  "displayName": "Ingestion Calls",
+  "orderNumber": 0,
+  "enabled": false,
+  "serviceCode": "NSS",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4744,
+  "name": "National Dashboard: Ingestion Coverage",
+  "url": "/national-dashboard/monitoring/coverage",
+  "displayName": "Ingestion Coverage",
+  "orderNumber": 0,
+  "enabled": false,
+  "serviceCode": "NSS",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4745,
+  "name": "National Dashboard: Ingestion ULBs",
+  "url": "/national-dashboard/monitoring/ulbs",
+  "displayName": "Ingestion ULBs",
+  "orderNumber": 0,
+  "enabled": false,
+  "serviceCode": "NSS",
+  "code": "null",
+  "path": ""
+} 
 ]
 }
