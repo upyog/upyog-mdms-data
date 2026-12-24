@@ -38689,6 +38689,102 @@
     "actionid": 4741,
     "actioncode": "",
     "tenantId": "pg"
-  }
-  ]
+  },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 3020,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 94002,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 94004,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 94001,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 2999,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_APPROVER",
+      "actionid": 3020,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_APPROVER",
+      "actionid": 94002,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_APPROVER",
+      "actionid": 94004,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_APPROVER",
+      "actionid": 94001,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_ADMIN",
+      "actionid": 3020,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_ADMIN",
+      "actionid": 94002,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_ADMIN",
+      "actionid": 94004,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_ADMIN",
+      "actionid": 94001,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_VIEWER",
+      "actionid": 3020,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_VIEWER",
+      "actionid": 94002,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_VIEWER",
+      "actionid": 94004,
+      "actioncode": "",
+      "tenantId": "pg"
+    }
+]
 }

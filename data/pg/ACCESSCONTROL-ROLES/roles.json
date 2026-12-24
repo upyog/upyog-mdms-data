@@ -1151,6 +1151,26 @@
       "code": "WMS_VIEWER",
       "name": "WMS Viewer",
       "description": "Search, view and export within jurisdiction"
+    },
+    {
+      "code": "VENDOR_MAKER",
+      "name": "VENDOR MAKER",
+      "description": "Vendor Master maker"
+    },
+    {
+      "code": "VENDOR_APPROVER",
+      "name": "VENDOR APPROVER",
+      "description": "Vendor Master approver"
+    },
+    {
+      "code": "VENDOR_ADMIN",
+      "name": "VENDOR ADMIN",
+      "description": "Vendor Master admin"
+    },
+    {
+      "code": "VENDOR_VIEWER",
+      "name": "VENDOR VIEWER",
+      "description": "Vendor Master viewer"
     }
   ]
 }

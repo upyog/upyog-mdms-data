@@ -1,0 +1,30 @@
+{
+  "tenantId": "pg",
+  "moduleName": "vendor-management",
+  "EntityType": [
+    {
+      "code": "FIRM",
+      "name": "Firm",
+      "active": true,
+      "tenantId": "pg"
+    },
+    {
+      "code": "INDIVIDUAL",
+      "name": "Individual",
+      "active": true,
+      "tenantId": "pg"
+    },
+    {
+      "code": "COMPANY",
+      "name": "Company",
+      "active": true,
+      "tenantId": "pg"
+    },
+    {
+      "code": "LLP",
+      "name": "LLP",
+      "active": true,
+      "tenantId": "pg"
+    }
+  ]
+}

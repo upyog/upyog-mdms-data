@@ -1,0 +1,18 @@
+{
+  "tenantId": "pg",
+  "moduleName": "vendor-management",
+  "IntegrationMode": [
+    {
+      "code": "FA",
+      "name": "F&A",
+      "active": true,
+      "tenantId": "pg"
+    },
+    {
+      "code": "NON_FA",
+      "name": "Non-F&A",
+      "active": true,
+      "tenantId": "pg"
+    }
+  ]
+}

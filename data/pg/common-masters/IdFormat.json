@@ -857,6 +857,10 @@
         {
             "format": "WMS-MOE-[cy:yyyy-MM-dd]-[SEQ_EG_WMS_MOE_APPLICATION]",
             "idname": "wms.modeexecution.applicationnumber"
+        },
+        {
+            "format": "WF-[CITY.CODE]-[cy:yyyy-MM-dd]-[SEQ_EG_WF_VENDOR]",
+            "idname": "works.vendor.application.number"
         }
     ]
 }

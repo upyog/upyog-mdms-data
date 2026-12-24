@@ -1,0 +1,24 @@
+{
+  "tenantId": "pg",
+  "moduleName": "vendor-management",
+  "VendorStatus": [
+    {
+      "code": "ACTIVE",
+      "name": "Active",
+      "active": true,
+      "tenantId": "pg"
+    },
+    {
+      "code": "INACTIVE",
+      "name": "Inactive",
+      "active": true,
+      "tenantId": "pg"
+    },
+    {
+      "code": "BLACKLISTED_DEBARRED",
+      "name": "Blacklisted / Debarred",
+      "active": true,
+      "tenantId": "pg"
+    }
+  ]
+}

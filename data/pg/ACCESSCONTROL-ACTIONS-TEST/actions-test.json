@@ -30604,6 +30604,42 @@
   "serviceCode": "works-management-service",
   "code": "null",
   "path": ""
-}
+},
+    {
+      "id": 94001,
+      "name": "Vendor update",
+      "url": "/vendor-management/api/v1/_update",
+      "displayName": "Vendor update",
+      "orderNumber": 1,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "vendor",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 94002,
+      "name": "Vendor search",
+      "url": "/vendor-management/api/v1/_search",
+      "displayName": "Vendor search",
+      "orderNumber": 1,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "vendor",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 94004,
+      "name": "Vendor history",
+      "url": "/vendor-management/api/v1/_history",
+      "displayName": "Vendor history",
+      "orderNumber": 1,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "vendor",
+      "code": "null",
+      "path": ""
+    }
 ]
 }

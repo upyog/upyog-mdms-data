@@ -527,6 +527,40 @@
       ]
     }
   },
+  "vendor-management": {
+    "VendorType": {
+      "masterName": "VendorType",
+      "isStateLevel": true,
+      "uniqueKeys": [
+        "$.code",
+        "$.tenantId"
+      ]
+    },
+    "EntityType": {
+      "masterName": "EntityType",
+      "isStateLevel": true,
+      "uniqueKeys": [
+        "$.code",
+        "$.tenantId"
+      ]
+    },
+    "VendorStatus": {
+      "masterName": "VendorStatus",
+      "isStateLevel": true,
+      "uniqueKeys": [
+        "$.code",
+        "$.tenantId"
+      ]
+    },
+    "IntegrationMode": {
+      "masterName": "IntegrationMode",
+      "isStateLevel": true,
+      "uniqueKeys": [
+        "$.code",
+        "$.tenantId"
+      ]
+    }
+  },
   "RAINMAKER-PGR": {
     "ServiceDefs": {
       "masterName": "ServiceDefs",
