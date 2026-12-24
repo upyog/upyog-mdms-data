@@ -20460,7 +20460,7 @@
         "orderNumber": 1,
         "parentModule": "",
         "enabled": true,
-        "serviceCode": "vendor",
+        "serviceCode": "vendor-management",
         "code": "null",
         "path": ""
       },
@@ -20721,7 +20721,7 @@
         "orderNumber": 1,
         "parentModule": "",
         "enabled": true,
-        "serviceCode": "vendor",
+        "serviceCode": "vendor-management",
         "code": "null",
         "path": ""
       },
@@ -30613,7 +30613,7 @@
       "orderNumber": 1,
       "parentModule": "",
       "enabled": true,
-      "serviceCode": "vendor",
+      "serviceCode": "vendor-management",
       "code": "null",
       "path": ""
     },
@@ -30625,7 +30625,7 @@
       "orderNumber": 1,
       "parentModule": "",
       "enabled": true,
-      "serviceCode": "vendor",
+      "serviceCode": "vendor-management",
       "code": "null",
       "path": ""
     },
@@ -30637,7 +30637,7 @@
       "orderNumber": 1,
       "parentModule": "",
       "enabled": true,
-      "serviceCode": "vendor",
+      "serviceCode": "vendor-management",
       "code": "null",
       "path": ""
     }
