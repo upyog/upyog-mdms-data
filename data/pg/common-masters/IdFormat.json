@@ -861,6 +861,10 @@
         {
             "format": "WF-[CITY.CODE]-[cy:yyyy-MM-dd]-[SEQ_EG_WF_VENDOR]",
             "idname": "works.vendor.application.number"
+        },
+        {
+            "format": "VEN-[CITY.CODE]-[SEQ_EG_WORKS_VENDOR_CODE]",
+            "idname": "works.vendor.code"
         }
     ]
 }

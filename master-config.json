@@ -559,6 +559,14 @@
         "$.code",
         "$.tenantId"
       ]
+    },
+    "VendorPolicy": {
+      "masterName": "VendorPolicy",
+      "isStateLevel": true,
+      "uniqueKeys": [
+        "$.tenantId",
+        "$.code"
+      ]
     }
   },
   "RAINMAKER-PGR": {
